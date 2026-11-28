@@ -1,7 +1,7 @@
 // NationScope router: hash routes, no build step, no network.
 //
 //   #/                     home — world at a glance, top lists, browse all
-//   #/rankings             sortable table of all 30 countries
+//   #/rankings             sortable table of all 50 countries
 //   #/compare              side-by-side comparison of up to three countries
 //   #/country/<ISO3>       one country's profile
 //   #/about                sources, definitions and methods
