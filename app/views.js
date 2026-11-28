@@ -365,7 +365,7 @@ export function aboutView() {
       <li>World totals: population 8,140,897,523; GDP $111.67 trillion; life expectancy 73.5 years (WDI, 2024).</li>
       <li>Coverage: the 50 most populous countries in the world (World Bank, 2024) — from India
       (1.45 billion people) to Côte d'Ivoire (31.9 million). Together they hold 86% of world
-      population (7.04 billion of 8.14 billion people).</li>
+      population (7.02 billion of 8.14 billion people).</li>
       <li>Yemen is the one exception to the 2024 reference year: the World Bank publishes no GDP
       for Yemen after 2018, so Yemen's GDP, GDP per capita and GDP growth are 2018 figures
       ($21.6 billion, $634 per person, +0.8%). Every other Yemen figure is 2024, and every
