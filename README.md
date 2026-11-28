@@ -4,7 +4,7 @@
 
 # makefun-national-stats
 
-NationScope — explore population, GDP, GDP per capita, life expectancy, urban share, fertility and age structure for 30 countries, from World Bank World Development Indicators (reference year 2024), in a fully offline static site: country profiles with 2000–2024 population and GDP trend charts, sortable rankings, and side-by-side comparison of up to three countries.
+NationScope — explore population, GDP, GDP per capita, life expectancy, urban share, fertility and age structure for 50 countries, from World Bank World Development Indicators (reference year 2024), in a fully offline static site: country profiles with 2000–2024 population and GDP trend charts, sortable rankings, and side-by-side comparison of up to three countries.
 
 ## Run it
 
@@ -17,7 +17,7 @@ Then open http://localhost:8080 in a desktop or phone browser. No build step, no
 ## What is inside
 
 - `app/index.html` — the single page; all views are hash routes (`#/`, `#/rankings`, `#/compare`, `#/country/IND`, `#/about`)
-- `app/data.js` — 30 countries, 2024 World Bank WDI figures plus 2000–2024 population and GDP series, with sources noted in the file
+- `app/data.js` — 50 countries, 2024 World Bank WDI figures plus 2000–2024 population and GDP series, with sources noted in the file
 - `app/views.js` — home, rankings, country profile, compare and sources pages
 - `app/charts.js` — hand-rolled SVG line, bar and age-structure charts (no chart library)
 - `app/format.js` — number formatting; `app/main.js` — the hash router
