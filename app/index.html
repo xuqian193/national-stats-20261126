@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="NationScope — explore population, GDP, life expectancy and more for 30 countries, from World Bank data, 2024. Works fully offline.">
+<title>NationScope — National Statistics Explorer</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#/"><span class="brand-mark" aria-hidden="true">◉</span> NationScope</a>
+    <nav class="mainnav" aria-label="Main">
+      <a href="#/" data-nav="home">Home</a>
+      <a href="#/rankings" data-nav="rankings">Rankings</a>
+      <a href="#/compare" data-nav="compare">Compare</a>
+      <a href="#/about" data-nav="about">Sources &amp; methods</a>
+    </nav>
+    <form class="topsearch" id="topsearch" role="search" action="#/">
+      <label class="visually-hidden" for="q">Search a country</label>
+      <input id="q" name="q" type="search" placeholder="Search a country…" autocomplete="off">
+      <button type="submit">Search</button>
+    </form>
+  </div>
+</header>
+<main id="app" class="wrap"></main>
+<footer class="footer">
+  <div class="wrap">
+    <p><strong>NationScope</strong> is an independent statistics explorer. Figures are World Bank
+    World Development Indicators, reference year 2024 unless stated, retrieved 28 November 2026.
+    Population and GDP series are World Bank estimates; national offices may publish slightly
+    different numbers. Nothing on this page is fetched from the network — all data ships with the site.</p>
+    <p class="foot-links"><a href="#/about">Sources &amp; methods</a> · <a href="#/rankings">Rankings</a> ·
+    <a href="#/compare">Compare countries</a></p>
+  </div>
+</footer>
+</body>
+</html>
